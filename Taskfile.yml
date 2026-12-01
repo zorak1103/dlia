@@ -136,7 +136,7 @@ tasks:
     desc: Install the gremlins binary locally for native use (tracked by Renovate)
     cmds:
       # renovate: datasource=go depName=github.com/go-gremlins/gremlins
-      - go install github.com/go-gremlins/gremlins/cmd/gremlins@v0.6.0
+      - go install github.com/go-gremlins/gremlins/cmd/gremlins@v0.7.0
 
   # ============================================================================
   # SECURITY
