@@ -409,8 +409,7 @@ func displayLogsPreview(logs []docker.LogEntry, scanCfg *scanConfig) {
 	if scanCfg.verbose && len(logs) > 0 {
 		fmt.Printf("        \n")
 		displayCount := min(len(logs), 10)
-		for j := range displayCount {
-			entry := logs[j]
+		for _, entry := range logs[:displayCount] {
 			fmt.Printf("        [%s] %s\n", entry.Timestamp, entry.Message)
 		}
 		if len(logs) > 10 {
