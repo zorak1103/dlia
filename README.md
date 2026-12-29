@@ -51,7 +51,7 @@ The compose file runs DLIA together with a read-only socket proxy, so DLIA never
 
 #### Option 2: Build from Source
 
-Requires Go 1.26 or higher.
+Requires Go 1.27 or higher.
 
 ```bash
 # Clone the repository

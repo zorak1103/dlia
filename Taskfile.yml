@@ -36,7 +36,7 @@ tasks:
   clean:
     desc: Remove build artifacts
     cmds:
-      - rm -f {{.BINARY}}{{exeExt}} coverage.out coverage-report.txt vulncheck_output.json
+      - rm -f {{.BINARY}}{{exeExt}} coverage.out coverage-report.txt
 
   # ============================================================================
   # TESTING
@@ -144,7 +144,7 @@ tasks:
   vulncheck:
     desc: Run govulncheck (CI installs it; locally run `task vulncheck:install` first)
     cmds:
-      - govulncheck ./...
+      - go run ./tools/vulngate
 
   vulncheck:install:
     desc: Install govulncheck locally (tracked by Renovate)
