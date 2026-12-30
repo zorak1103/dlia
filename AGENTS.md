@@ -32,6 +32,7 @@ task fmt:check
 
 # Static analysis and security
 task vet
+task vet:eval        # eval suite is behind the `eval` build tag, so plain vet skips it
 task vulncheck       # locally run `task vulncheck:install` first
 
 # Mutation testing (runs the official gremlins image via Docker, toolchain auto-selected)
@@ -39,6 +40,7 @@ task gremlins        # native binary alternative: `task gremlins:install` first
 
 # Dependency management
 task tidy
+task tidy:check      # non-destructive, enforced in CI
 task deps:download
 
 # Install git hooks (run once after cloning)

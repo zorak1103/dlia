@@ -58,6 +58,12 @@ jobs:
           fi
           echo "All files are properly formatted"
 
+      - name: Check go.mod and go.sum are tidy
+        run: task tidy:check
+
+      - name: Vet eval suite
+        run: task vet:eval
+
   # ============================================================================
   # TEST - Unit Tests with Coverage Enforcement
   # ============================================================================

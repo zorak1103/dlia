@@ -11,6 +11,7 @@
   "gitAuthor": "renovate-bot <renovate@github.com>",
   "branchPrefix": "renovate/",
   "commitMessagePrefix": "chore(deps): ",
+  "postUpdateOptions": ["gomodTidy", "gomodUpdateImportPaths"],
   "packageRules": [
     {
       "matchManagers": ["gomod"],
