@@ -101,6 +101,11 @@ tasks:
     cmds:
       - go vet ./...
 
+  vet:eval:
+    desc: Vet the eval suite, which plain `go vet ./...` skips (build tag; no LLM calls)
+    cmds:
+      - go vet -tags eval ./internal/eval/
+
   # ============================================================================
   # MUTATION TESTING
   # ============================================================================
@@ -159,6 +164,11 @@ tasks:
     desc: Tidy go modules
     cmds:
       - go mod tidy
+
+  tidy:check:
+    desc: Check that go.mod and go.sum are tidy (non-destructive)
+    cmds:
+      - go mod tidy -diff
 
   deps:download:
     desc: Download all dependencies
